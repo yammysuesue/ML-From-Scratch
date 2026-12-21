@@ -1,6 +1,6 @@
 import unittest
 import numpy as np
-import metrics as m
+from . import metrics as m
 
 y = [3, -0.5, 2, 7]
 p = [2.5, 0, 2, 8]
